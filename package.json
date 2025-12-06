@@ -1,0 +1,20 @@
+{
+  "name": "pagina-tejidos",
+  "version": "1.0.0",
+  "description": "Proyecto sobre tejidos que muestra diferentes patrones y estilos.",
+  "main": "src/index.html",
+  "scripts": {
+    "start": "live-server src"
+  },
+  "keywords": [
+    "tejidos",
+    "patrones",
+    "estilos"
+  ],
+  "author": "Tu Nombre",
+  "license": "MIT",
+  "dependencies": {},
+  "devDependencies": {
+    "live-server": "^1.2.1"
+  }
+}

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tejidos</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header>
+    <div class="logo">
+        <a href="#">
+            <img src="img/logo.png" alt="Logo Tejidos" width="120" height="40">
+        </a>
+    </div>
+    <nav role="navigation">
+        <button id="nav-toggle" class="nav-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav-list">
+            <span class="hamburger" aria-hidden="true"></span>
+        </button>
+
+        <ul id="nav-list" class="nav-list">
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#gallery">Patrones</a></li>
+            <li><a href="#contact" id="contact-link" role="button" aria-haspopup="dialog">Contacto</a></li>
+        </ul>
+    </nav>
+    </header>
+    
+    <main>
+        <h1>Bienvenidos a la Galería de Tejidos</h1>
+        <p>Explora nuestra colección de hermosos tejidos. Cada patrón cuenta una historia única y está hecho con amor y dedicación.</p>
+        
+        <section id="gallery">
+            <h2>Galería de Tejidos</h2>
+            <div class="pattern-container">
+                <!-- Los patrones de tejido se cargarán aquí dinámicamente -->
+            </div>
+        </section>
+       
+    </main>
+    
+    <footer>
+        <!-- Aquí se incluirá el pie de página -->
+    </footer>
+
+    <!-- Modal de contacto -->
+    <div id="contact-modal" class="modal" aria-hidden="true">
+        <div class="modal-backdrop" data-action="close"></div>
+        <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="contact-title">
+            <button class="modal-close" aria-label="Cerrar" data-action="close">×</button>
+            <h3 id="contact-title">Contacto</h3>
+            <p>Nombre: Jehimi Molina</p>
+            <p>Teléfono: <a href="tel:+584122951804">+58 412-2951804</a></p>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

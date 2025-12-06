@@ -1,0 +1,404 @@
+/* ================================================= */
+/* CONFIGURACIÓN BASE Y TIPOGRAFÍA */
+/* ================================================= */
+
+/* Se asume que 'Roboto' está enlazada o se usa como fallback */
+body {
+    font-family: 'Roboto', 'Helvetica Neue', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    /* Fondo muy sutil y neutro */
+    background-color: #f4f7f9; 
+    color: #1e293b; /* Gris oscuro para el texto principal */
+    line-height: 1.6;
+    scroll-behavior: smooth;
+}
+
+/* Contenedor principal para centrar el contenido y aplicar espaciado */
+/* Contenedor principal para centrar el contenido y aplicar espaciado */
+main {
+    width: 90%; /* Usa el 90% del ancho disponible */
+    /* Pero nunca exceda 1300px en pantallas muy grandes */
+    margin: 0 auto; /* Centra el contenedor automáticamente */
+    padding: 20px 0 60px 0; 
+}
+
+/* Estilo para los textos de introducción */
+main > h1, main > p {
+    text-align: center;
+    padding: 0 5%;
+}
+
+main > h1 {
+    font-size: clamp(2em, 5vw, 3.5em); /* Tipografía fluida (Responsive) */
+    font-weight: 800;
+    color: #1e3a8a; /* Azul Profundo */
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+main > p {
+    font-size: 1.1em;
+    color: #475569;
+    margin-bottom: 40px;
+}
+
+/* ================================================= */
+/* ENCABEZADO Y NAVEGACIÓN (Header) */
+/* ================================================= */
+
+header {
+    background: #1e3a8a; 
+    color: #ffffff;
+    padding: 15px 5%;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+    display: flex; /* Usamos Flexbox para alinear el logo/título y el menú */
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* --- Título del Logo/Sitio dentro del Header (Asumido) --- */
+.logo { 
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo img {
+    display: block;
+    max-height: 48px;
+    width: auto;
+}
+
+/* --- Navegación (Asumido: ul o nav dentro del header) --- */
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+}
+
+nav ul li a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 500;
+    padding: 10px 15px;
+    transition: background-color 0.3s, color 0.3s;
+    border-radius: 4px;
+}
+
+nav ul li a:hover {
+    background-color: #3b82f6; /* Azul de acento al pasar el ratón */
+}
+
+
+/* ================================================= */
+/* GALERÍA DE TEJIDOS (Sección de Patrones) */
+/* ================================================= */
+
+#gallery h2 {
+    font-size: 2em;
+    font-weight: 700;
+    color: #1e3a8a;
+    margin-bottom: 30px;
+    padding-left: 10px;
+    border-left: 5px solid #3b82f6; /* Un detalle moderno de acento */
+}
+
+.pattern-container {
+    /* Diseño de cuadrícula (Grid) para la galería */
+    display: grid;
+    /* Responsive Grid: columnas que se ajustan automáticamente */
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); 
+    gap: 30px; /* Espacio entre las tarjetas */
+}
+
+/* --- Tarjeta de Patrón Individual --- */
+.pattern-card {
+    background: #ffffff;
+    border-radius: 16px; /* Bordes más redondeados */
+    overflow: hidden;
+    /* Sombra de 'elevación' limpia y sutil */
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08); 
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.pattern-card:hover {
+    /* Efecto 3D sutil: un poco de movimiento y sombra más intensa */
+    transform: translateY(-8px); 
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15); 
+}
+
+.pattern-image {
+    width: 100%; /* <<-- ¡ESTO ES CLAVE! La imagen siempre ocupa el 100% del ancho de su contenedor. */
+    height: 250px; 
+    object-fit: cover; /* Esto recorta la imagen para cubrir el espacio sin distorsionarla. */
+    border-bottom: 1px solid #e5e7eb;
+    margin-left: 100px;
+}
+
+.pattern-info {
+    padding: 20px;
+}
+
+.pattern-info h3 {
+    font-size: 1.5em;
+    color: #1e3a8a;
+    margin: 0 0 10px 0;
+}
+
+.pattern-info p {
+    font-size: 0.95em;
+    color: #475569;
+    margin: 0;
+}
+
+/* --- Botón (Asumido si añades uno) --- */
+.button {
+    display: inline-block;
+    background-color: #3b82f6;
+    color: #ffffff;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: 600;
+    margin-top: 15px;
+    transition: background-color 0.3s;
+}
+
+.button:hover {
+    background-color: #1e3a8a;
+}
+
+/* ================================================= */
+/* PIE DE PÁGINA (Footer) */
+/* ================================================= */
+
+footer {
+    background: #1e3a8a;
+    color: #94a3b8; /* Gris azulado suave para el texto */
+    text-align: center;
+    padding: 20px 0;
+    font-size: 0.9em;
+    box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* --- Media Queries: Adaptación a Móviles (Responsive Design) --- */
+
+@media (max-width: 768px) {
+    /* Ajustes generales para tabletas y móviles */
+    main {
+        width: 95%; /* Usar más ancho en pantallas pequeñas */
+        padding-top: 10px;
+    }
+
+    /* Mostrar el nav (contiene el botón) y posicionarlo */
+    nav {
+        display: block; /* ANTES estaba oculto y por eso no se veía el botón */
+        position: relative;
+    }
+
+    /* Mostrar y estilizar el botón hamburguesa */
+    .nav-toggle {
+        display: block;
+        background: transparent;
+        border: 0;
+        padding: 8px;
+        cursor: pointer;
+        z-index: 60;
+    }
+
+    .hamburger,
+    .hamburger::before,
+    .hamburger::after {
+        background: #fff; /* Color visible sobre el header oscuro */
+    }
+
+    .hamburger {
+        display: block;
+        width: 22px;
+        height: 2px;
+        position: relative;
+    }
+    .hamburger::before,
+    .hamburger::after {
+        content: "";
+        position: absolute;
+        left: 0;
+        width: 22px;
+        height: 2px;
+    }
+    .hamburger::before { top: -7px; }
+    .hamburger::after { top: 7px; }
+
+    /* Ocultar la lista por defecto y mostrarla al abrir el menú */
+    .nav-list {
+        display: none;
+        position: absolute;
+        top: 64px;
+        right: 16px;
+        flex-direction: column;
+        background: #ffffff;
+        border-radius: 8px;
+        padding: 12px;
+        box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+        min-width: 160px;
+        z-index: 50;
+    }
+
+    header.nav-open .nav-list {
+        display: flex;
+    }
+
+    .nav-list a {
+        padding: 8px 12px;
+        display: block;
+        color: #1e293b;
+    }
+
+    /* Título más pequeño en móviles */
+    main > h1 {
+        font-size: 2em;
+    }
+
+    .pattern-card {
+        border-radius: 12px; /* Ligeramente menos redondeado */
+    }
+
+    .pattern-card:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+    }
+}
+
+/* Asegura resolución exacta y recorte limpio */
+.pattern img {
+    width: 300px;    /* coincide con TARGET_WIDTH */
+    height: 200px;   /* coincide con TARGET_HEIGHT */
+    object-fit: cover; /* recorta manteniendo proporciones */
+    display: block;
+}
+
+/* Estilos opcionales para el contenedor */
+.pattern {
+    margin: 8px;
+    overflow: hidden;
+}
+
+/* ================================================= */
+/* MODALES (Para Contacto u Otras Interacciones) */
+/* ================================================= */
+
+/* Modal de contacto */
+.modal {
+    position: fixed;
+    inset: 0;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    z-index: 9999;
+}
+
+.modal.is-open {
+    display: flex;
+}
+
+.modal-backdrop {
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.5);
+}
+
+.modal-dialog {
+    position: relative;
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    z-index: 1;
+    max-width: 90%;
+    width: 320px;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.2);
+    text-align: center;
+}
+
+.modal-close {
+    position: absolute;
+    top: 6px;
+    right: 8px;
+    background: transparent;
+    border: none;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+/* Ajustes opcionales para accesibilidad */
+.modal-dialog a {
+    color: #0066cc;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+/* Botón hamburguesa */
+.nav-toggle {
+    display: none;
+    background: transparent;
+    border: 0;
+    padding: 8px;
+    cursor: pointer;
+}
+.hamburger {
+    display: block;
+    width: 22px;
+    height: 2px;
+    background: #fffefe;
+    position: relative;
+}
+.hamburger::before,
+.hamburger::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    width: 22px;
+    height: 2px;
+    background: #ffffff;
+}
+.hamburger::before { top: -7px; }
+.hamburger::after { top: 7px; }
+
+/* Nav lista (escritorio) */
+.nav-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 16px;
+    align-items: center;
+}
+
+/* Móvil: ocultar lista, mostrar toggle */
+@media (max-width: 768px) {
+    .nav-toggle { display: block; }
+
+    .nav-list {
+        display: none;
+        position: absolute;
+        top: 64px;
+        right: 16px;
+        flex-direction: column;
+        background: #fff;
+        border-radius: 8px;
+        padding: 12px;
+        box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+        min-width: 160px;
+        z-index: 50;
+    }
+
+    header.nav-open .nav-list {
+        display: flex;
+    }
+
+    .nav-list a {
+        padding: 8px 12px;
+        display: block;
+    }
+}

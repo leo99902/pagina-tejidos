@@ -1,0 +1,29 @@
+{
+  "patterns": [
+    {
+      "name": "Punto de Cruz",
+      "description": "Un patrón clásico que utiliza puntadas en forma de X para crear imágenes y diseños.",
+      "image": "./img/imagex.png"
+    },
+    {
+      "name": "Ganchillo",
+      "description": "Técnica que utiliza un gancho para crear tejidos a partir de hilo o lana.",
+      "image": "./img/imageb.png"
+    },
+    {
+      "name": "Jacquard",
+      "description": "Un tejido que permite crear patrones complejos y coloridos mediante el uso de hilos de diferentes colores.",
+      "image": "./img/imagec.png"
+    },
+    {
+      "name": "Punto de Arroz",
+      "description": "Un patrón sencillo que crea una textura similar al arroz, muy utilizado en prendas de vestir.",
+      "image": "./img/imaged.png"
+    },
+    {
+      "name": "Punto de Soga",
+      "description": "Un patrón que imita la textura de una cuerda, ideal para proyectos de decoración.",
+      "image": "./img/imagee.png"
+    }
+  ]
+}
